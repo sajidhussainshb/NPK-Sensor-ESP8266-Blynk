@@ -10,7 +10,7 @@ A professional IoT project that reads data from a 7-in-1 NPK soil sensor (via Mo
 
 ## Hardware Used
 - ESP8266 NodeMCU
-- JXCT 7-in-1 NPK Soil Sensor (RS485 Modbus)
+- NPK 7-in-1 NPK Soil Sensor (RS485 Modbus)
 - RS485 to TTL Converter Module
 
 ## Wiring Diagram
@@ -31,7 +31,7 @@ A professional IoT project that reads data from a 7-in-1 NPK soil sensor (via Mo
 | GND            | GND     |
 
 ## Blynk Setup
-1. Create a new template in Blynk Cloud with the provided ID and Name.
+1. Create a new template in Blynk Cloud with the your ID and Name.
 2. Add 7 Data Streams (V0-V6) for each parameter.
 3. Build a dashboard with gauges/charts for each stream.
 
